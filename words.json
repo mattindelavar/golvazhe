@@ -11212,10 +11212,10 @@
     "id": 1020,
     "farsi": "غبطه",
     "transliteration": "ghebte",
-    "meaning": "envy without malice",
+    "meaning": "envy",
     "partOfSpeech": "noun",
     "exampleFarsi": "به زندگی آرام آن‌ها غبطه می‌خوردم.",
-    "exampleTransliteration": "Be zendegi-ye ārām-e ānhā ghebteh mikhordam.",
+    "exampleTransliteration": "Be zendegi-ye ārām-e ānhā ghebte mikhordam.",
     "exampleEnglish": "I envied their peaceful life.",
     "level": "advanced"
   },
@@ -11486,11 +11486,11 @@
   {
     "id": 1045,
     "farsi": "اصالت",
-    "transliteration": "asālat",
+    "transliteration": "esālat",
     "meaning": "authenticity, nobility of origin",
     "partOfSpeech": "noun",
     "exampleFarsi": "اصالت این فرش در طرح‌های دست‌بافش مشخص است.",
-    "exampleTransliteration": "Asālat-e in farsh dar tarh-hā-ye dast-bāfash moshakhas ast.",
+    "exampleTransliteration": "Esālat-e in farsh dar tarh-hā-ye dast-bāfash moshakhas ast.",
     "exampleEnglish": "The authenticity of this carpet is evident in its handwoven patterns.",
     "level": "advanced"
   },
